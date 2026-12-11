@@ -11,3 +11,24 @@ body {
     background-color: #f4f4f4;
     color: #333;
 }
+
+/* Header */
+
+header {
+    background-color: #e85d04;
+    color: white;
+    text-align: centre;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    text-align: centre;
+}
