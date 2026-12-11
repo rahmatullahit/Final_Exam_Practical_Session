@@ -32,3 +32,23 @@ header h1 {
     margin: 30px auto;
     text-align: centre;
 }
+
+.container h2 {
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: cnetre;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    padding: 12px;
+    width: 250px;
+    border: 1px soild #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
