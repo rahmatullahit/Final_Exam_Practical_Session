@@ -11,6 +11,37 @@
         <h1>Meal Finder</h1>
         <p>Discover delicious meals from around the world</p>
     </header>
+      <!-- Main Part -->
+    <div class="container">
+
+        <h2>Search Your Favourite Meal</h2>
+           <div class="search-box">
+
+            <input type="text" id="mealSearch"
+                placeholder="Enter meal name...">
+
+            <input type="number" id="resultCount"
+                placeholder="Number of results"
+                min="1" value="5">
+
+            <button onclick="searchMeals()">SEARCH</button>
+
+        </div>
+
+        <div class="show-all">
+            <button id="showAllButton"
+                onclick="showAllMeals()">
+                SHOW ALL
+            </button>
+        </div>
+
+        <h2 class="result-heading">Search Results</h2>
+
+        <p id="message"></p>
+
+        <div id="mealResults" class="meal-results"></div>
+
+    </div>
     
 
 
