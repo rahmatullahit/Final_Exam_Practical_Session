@@ -81,3 +81,18 @@ header h1 {
     display: none;
     font-size: 15px;
 }
+
+#showAllButton:hover {
+    background-color: #555;
+}
+
+.result-heading {
+    margin-top: 30px;
+}
+
+.meal-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
